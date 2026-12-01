@@ -11,6 +11,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0136-single-number/) | Easy |
+| [0190-reverse-bits](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0231-power-of-two/) | Easy |
 | [0338-counting-bits](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0338-counting-bits/) | Easy |
@@ -26,6 +27,7 @@
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0190-reverse-bits](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
