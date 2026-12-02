@@ -6,6 +6,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0231-power-of-two](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0231-power-of-two/) | Easy |
+| [0371-sum-of-two-integers](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0371-sum-of-two-integers/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -15,6 +16,7 @@
 | [0191-number-of-1-bits](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0231-power-of-two/) | Easy |
 | [0338-counting-bits](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0338-counting-bits/) | Easy |
+| [0371-sum-of-two-integers](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0476-number-complement](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0476-number-complement/) | Easy |
 | [0832-flipping-an-image](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0832-flipping-an-image/) | Easy |
 | [0868-binary-gap](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0868-binary-gap/) | Easy |
