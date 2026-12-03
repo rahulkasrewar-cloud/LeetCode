@@ -26,6 +26,7 @@
 | ------- | ------- |
 | [0136-single-number](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0136-single-number/) | Easy |
 | [0832-flipping-an-image](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0832-flipping-an-image/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -51,4 +52,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0338-counting-bits](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0338-counting-bits/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1480-running-sum-of-1d-array](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 <!---LeetCode Topics End-->
