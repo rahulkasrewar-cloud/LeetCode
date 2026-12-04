@@ -24,6 +24,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0001-two-sum/) | Easy |
 | [0136-single-number](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0136-single-number/) | Easy |
 | [0832-flipping-an-image](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0832-flipping-an-image/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/1480-running-sum-of-1d-array/) | Easy |
@@ -56,4 +57,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/1480-running-sum-of-1d-array/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0001-two-sum/) | Easy |
 <!---LeetCode Topics End-->
