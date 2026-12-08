@@ -29,6 +29,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0136-single-number](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0136-single-number/) | Easy |
 | [0283-move-zeroes](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0283-move-zeroes/) | Easy |
+| [0719-find-k-th-smallest-pair-distance](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0719-find-k-th-smallest-pair-distance/) | Hard |
 | [0832-flipping-an-image](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0832-flipping-an-image/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Divide and Conquer
@@ -45,6 +46,7 @@
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0283-move-zeroes/) | Easy |
+| [0719-find-k-th-smallest-pair-distance](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0719-find-k-th-smallest-pair-distance/) | Hard |
 | [0832-flipping-an-image](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0832-flipping-an-image/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -71,4 +73,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0719-find-k-th-smallest-pair-distance](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0719-find-k-th-smallest-pair-distance/) | Hard |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0719-find-k-th-smallest-pair-distance](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0719-find-k-th-smallest-pair-distance/) | Hard |
 <!---LeetCode Topics End-->
