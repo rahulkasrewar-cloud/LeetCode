@@ -31,6 +31,7 @@
 | [0283-move-zeroes](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0719-find-k-th-smallest-pair-distance/) | Hard |
 | [0832-flipping-an-image](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0832-flipping-an-image/) | Easy |
+| [0875-koko-eating-bananas](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -77,6 +78,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0719-find-k-th-smallest-pair-distance/) | Hard |
+| [0875-koko-eating-bananas](https://github.com/rahulkasrewar-cloud/LeetCode/tree/main/0875-koko-eating-bananas/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
